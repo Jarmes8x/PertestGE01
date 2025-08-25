@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบทดสอบ - ภูมิปัญญาท้องถิ่นและการพัฒนาคุณภาพชีวิต</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>แบบทดสอบภูมิปัญญาท้องถิ่น</h1>
+            <p>ภูมิปัญญาท้องถิ่นและการพัฒนาคุณภาพชีวิต</p>
+        </div>
+
+        <div class="quiz-nav">
+            <div class="chapter-buttons">
+                <button class="chapter-btn active" onclick="showChapter(1)">บทที่ 1</button>
+                <button class="chapter-btn" onclick="showChapter(2)">บทที่ 2</button>
+                <button class="chapter-btn" onclick="showChapter(3)">บทที่ 3</button>
+            </div>
+            <div class="quiz-info">
+                <div class="progress-container">
+                    <span>ความคืบหน้า:</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                    </div>
+                    <span id="progressText">0/20</span>
+                </div>
+                <div class="score-display" id="scoreDisplay">คะแนน: 0</div>
+            </div>
+        </div>
+
+        <div id="chapterTitle" class="chapter-title">
+            บทที่ 1: ภูมิปัญญาท้องถิ่นและการพัฒนาคุณภาพชีวิต
+        </div>
+
+        <div id="quizContainer">
+            <!-- Questions will be loaded here -->
+        </div>
+
+        <div class="controls">
+            <button class="btn btn-secondary" id="prevBtn" onclick="previousQuestion()" disabled>ก่อนหน้า</button>
+            <div>
+                <button class="btn btn-primary" id="checkBtn" onclick="checkAnswer()" style="display: none;">ตรวจสอบ</button>
+                <button class="btn btn-primary" id="nextBtn" onclick="nextQuestion()" disabled>ถัดไป</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js">
+       
+    </script>
+</body>
+</html>
